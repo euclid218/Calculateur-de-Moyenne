@@ -1,2 +1,2 @@
-# Moyenne-pronote
-Ceci est un utilitaire programmé en C++ qui permet de calculer sa moyenne générale si tu ne peux plus voir la tienne 
+# Calculateur de Moyenne Générale
+Ceci est un utilitaire programmé en C++ qui permet de calculer sa moyenne générale intuitivement sans passer par des calculs 
